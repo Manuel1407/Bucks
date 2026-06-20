@@ -2,9 +2,12 @@ server:
   port: 9001
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/rewardyourteacher_db
-    password: 123456
-    username: postgres
+#    url: jdbc:postgresql://localhost:5432/rewardyourteacher_db
+#    password: 123456
+#    username: postgres
+    url: jdbc:mysql://localhost:3306/rewardyourteacher_db
+    password: root
+    username: password
   jpa:
     hibernate:
       ddl-auto: create
@@ -12,7 +15,7 @@ spring:
         implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyJpaCompliantImpl
     properties:
       hibernate:
-        dialect: org.hibernate.dialect.PostgreSQL94Dialect
+        dialect: org.hibernate.dialect.MySQLDialect
         format_sql: true
     show-sql: false
   main:

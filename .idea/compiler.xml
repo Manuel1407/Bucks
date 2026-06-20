@@ -8,11 +8,13 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="reward_your_teacher" />
+        <module name="SwissPay" />
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="SwissPay" options="-parameters" />
       <module name="reward_your_teacher" options="-parameters" />
     </option>
   </component>
